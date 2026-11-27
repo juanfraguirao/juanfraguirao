@@ -12,7 +12,7 @@
 
 ### 👋 Hola, somos Studio Metanoia
 
-Un estudio pequeño en **Chiapas, México**, que diseña y desarrolla **páginas web, apps y herramientas gratuitas** con atención cercana.
+Un estudio pequeño en **Chiapas, México**, fundado por **Juanfra Guirao**, que diseña y desarrolla **páginas web, apps y herramientas gratuitas** con atención cercana.
 *Metanoia (μετάνοια): cambio de mente.* Creados para cambiar de mentalidad. **Creados para crear.**
 
 - 🎨 **Páginas web** que se ven bien, cargan rápido y están listas para México (aviso de privacidad, términos y precios claros).
@@ -44,7 +44,7 @@ Si alguna de nuestras herramientas te sirvió, tu donación nos ayuda a **seguir
 
 ### Hi, we're Studio Metanoia
 
-A small studio from **Chiapas, Mexico**, designing and building **websites, apps and free tools** with a personal touch. *Metanoia (μετάνοια): a change of mind.* **Made to create.**
+A small studio from **Chiapas, Mexico**, founded by **Juanfra Guirao**, designing and building **websites, apps and free tools** with a personal touch. *Metanoia (μετάνοια): a change of mind.* **Made to create.**
 
 - 🎨 Fast, beautiful **websites**.
 - 📱 Custom **web and desktop apps**.
